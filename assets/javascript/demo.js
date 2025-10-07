@@ -1,0 +1,185 @@
+item();
+async function item() {
+    let prods= await fetch("/assets/json/mart.json");
+    let data= await prods.json();
+
+    // let prod=data.filter(temp=>temp.Type===params);
+    let el=data.filter(temp=>temp.Type=='electronics');
+    let toy=data.filter(tem=>tem.Type==='Toys');
+    let fas=data.filter(te=>te.Type==='Fashion');
+    let mob=data.filter(t=>t.Type==='Mobiles');
+
+    mobilefunc(mob);
+    toysfunc(toy);
+    fashionfunc(fas);
+    electfunc(el);
+    
+    resetSwiper();
+
+}
+
+function mobilefunc(data){
+
+    let m=document.getElementById("mobile");
+    m.innerHTML='';
+    data.forEach(product => {
+        let price=product.Price;
+        let Discount= product.Price-(product.Price/100*product.Discount);
+        let Name=product.name;
+        let card=document.createElement("div");
+        card.classList.add('swiper-slide');
+        let string='';
+
+         string+=`      <div class="card" class="h-100">
+                        <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem">
+                        <div class="card-body" id="my-card"style="padding-top:20px;">                     
+                            <p><b>${Name}</b></p>
+                            <p> Product cost:<strike>${price}</strike></p>
+                            <p>Final price: ${Discount} (${product.Discount}% off)</p>
+                            <p>Rating:${starRepeat(product.Rating)}</p>
+                            <button type="button" class="btn btn-success">View</button>
+                        </div>
+                      </div>`;
+                      
+        card.innerHTML=string;                    //string in temp variable will be assigned to card for DOM update
+        m.appendChild(card);
+        });
+        // resetSwiper();
+
+}
+function fashionfunc(data){
+let F=document.getElementById("fashion");
+    F.innerHTML='';
+    data.forEach(product => {
+        let price=product.Price;
+        let Discount= product.Price-(product.Price/100*product.Discount);
+        let Name=product.name;
+        let card=document.createElement("div");
+        card.classList.add('swiper-slide');
+        let stringg='';
+
+         stringg+=`      <div class="card" class="h-100">
+                        <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem">
+                        <div class="card-body" id="my-card"style="padding-top:20px;">                     
+                            <p><b>${Name}</b></p>
+                            <p> Product cost:<strike>${price}</strike></p>
+                            <p>Final price: ${Discount} (${product.Discount}% off)</p>
+                            <p>Rating:${starRepeat(product.Rating)}</p>
+                            <button type="button" class="btn btn-success">View</button>
+                        </div>
+                      </div>`;
+                      
+        card.innerHTML=stringg;                    //string in temp variable will be assigned to card for DOM update
+        F.appendChild(card);
+        });
+        // resetSwiper();
+
+}
+function toysfunc(data){
+    let T=document.getElementById("toys");
+    T.innerHTML='';
+    data.forEach(product => {
+        let price=product.Price;
+        let Discount= product.Price-(product.Price/100*product.Discount);
+        let Name=product.name;
+        let card=document.createElement("div");
+        card.classList.add('swiper-slide');
+        let stringgg='';
+
+         stringgg+=`      <div class="card" class="h-100">
+                        <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem">
+                        <div class="card-body" id="my-card"style="padding-top:20px;">                     
+                            <p><b>${Name}</b></p>
+                            <p> Product cost:<strike>${price}</strike></p>
+                            <p>Final price: ${Discount} (${product.Discount}% off)</p>
+                            <p>Rating:${starRepeat(product.Rating)}</p>
+                            <button type="button" class="btn btn-success">View</button>
+                        </div>
+                      </div>`;
+                      
+        card.innerHTML=stringgg;                    //string in temp variable will be assigned to card for DOM update
+        T.appendChild(card);
+        });
+        // resetSwiper();
+
+}
+function electfunc(data){
+
+let E=document.getElementById("elect");
+    E.innerHTML='';
+    data.forEach(product => {
+        let price=product.Price;
+        let Discount= product.Price-(product.Price/100*product.Discount);
+        let Name=product.name;
+        let card=document.createElement("div");
+        card.classList.add('swiper-slide');
+        let stringggg='';
+
+         stringggg+=`      <div class="card" class="h-100">
+                        <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem">
+                        <div class="card-body" id="my-card"style="padding-top:20px;">                     
+                            <p><b>${Name}</b></p>
+                            <p> Product cost:<strike>${price}</strike></p>
+                            <p>Final price: ${Discount} (${product.Discount}% off)</p>
+                            <p>Rating:${starRepeat(product.Rating)}</p>
+                            <button type="button" class="btn btn-success">View</button>
+                        </div>
+                      </div>`;
+                      
+        card.innerHTML=stringggg;                    //string in temp variable will be assigned to card for DOM update
+        E.appendChild(card);
+        });
+        // resetSwiper();
+}
+
+
+function starRepeat(star){                  // function used for getting star rating 
+    let stars = "";
+
+    for(let i = 1; i <= 5; i++){
+        if(i <= star)
+            stars += '<i class="bi bi-star-fill"></i>';
+        else
+          stars += '<i class="bi bi-star"></i>';
+        }
+      return stars;
+    }
+
+    
+    // var swiper;
+    function resetSwiper() {                        //function used for resetting swiper
+       if (window.swiperInstance) {
+        window.swiperInstance.destroy();
+      }
+      window.swiperInstance = new Swiper(".mySwiper", {
+        slidesPerView: slidersCount(),
+        spaceBetween: 30,
+        freeMode:true,
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    }
+
+    function slidersCount(){                            //function used for setting number of slides for different devices.
+        var len=window.innerWidth;
+        var scr;
+        if(len<576){
+          scr=1;
+        }
+        else if(len>=576&&len<992){
+          scr=2;
+        }
+        else if(len>=992&&len<1200){
+          scr=3;
+        }
+        else{
+          scr=4;
+        }
+        return scr;
+    }
+
+    window.addEventListener('resize',function(){            //if resizing event occurs this function will be executed
+      resetSwiper();
+    });

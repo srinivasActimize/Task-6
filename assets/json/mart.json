@@ -1,0 +1,29 @@
+[{"Type":"electronics","img":"/assets/images/electronics/electronic_1.jpg","name":"trimmer","Price":30000,"Rating":4,"Discount":30},
+ {"Type":"electronics","img":"/assets/images/electronics/electronic_4.jpg","name":"Fridge","Price":40000,"Rating":2,"Discount":25},
+ {"Type":"electronics","img":"/assets/images/electronics/electronic_2.jpg","name":"trimmer","Price":20000,"Rating":4,"Discount":30},
+ {"Type":"electronics","img":"/assets/images/electronics/electronic_3.jpg","name":"trimmer","Price":30000,"Rating":4,"Discount":30},
+ {"Type":"electronics","img":"/assets/images/electronics/electronic__5.jpg","name":"Fridge","Price":40000,"Rating":2,"Discount":25},
+ {"Type":"electronics","img":"/assets/images/electronics/electronic_1.jpg","name":"trimmer","Price":20000,"Rating":4,"Discount":30},
+ {"Type":"electronics","img":"/assets/images/electronics/electronic_6.jpg","name":"Fridge","Price":30000,"Rating":4,"Discount":30},
+ {"Type":"electronics","img":"/assets/images/electronics/electronic_7.jpg","name":"mix jar","Price":40000,"Rating":2,"Discount":25},
+ 
+ {"Type":"Fashion","img":"/assets/images/fashion/fashion_8.jpg","name":"kurtha","Price":20000,"Rating":4,"Discount":30},
+ {"Type":"Fashion","img":"/assets/images/fashion/fashion_9.jpg","name":"pant","Price":30000,"Rating":4,"Discount":30},
+ {"Type":"Fashion","img":"/assets/images/fashion/fashion_10.jpg","name":"kurtha","Price":40000,"Rating":2,"Discount":25},
+ {"Type":"Fashion","img":"/assets/images/fashion/fashion_11.jpg","name":"shirt","Price":20000,"Rating":4,"Discount":30},
+ {"Type":"Fashion","img":"/assets/images/fashion/fashion_12.jpg","name":"shirt","Price":20000,"Rating":4,"Discount":30},
+ {"Type":"Fashion","img":"/assets/images/fashion/fashion_14.jpg","name":"shirt","Price":30000,"Rating":4,"Discount":30},
+
+ {"Type":"Mobiles","img":"/assets/images/mobiles/mobile_1.jpg","name":"iphone","Price":40000,"Rating":2,"Discount":25},
+ {"Type":"Mobiles","img":"/assets/images/mobiles/mobile_2.jpg","name":"onePlus","Price":20000,"Rating":4,"Discount":30},
+ {"Type":"Mobiles","img":"/assets/images/mobiles/mobile_3.jpg","name":"redmi","Price":20000,"Rating":4,"Discount":30},
+ {"Type":"Mobiles","img":"/assets/images/mobiles/mobile_4.jpg","name":"Apple","Price":30000,"Rating":4,"Discount":30},
+ {"Type":"Mobiles","img":"/assets/images/mobiles/mobile_5.jpg","name":"vivo","Price":40000,"Rating":2,"Discount":25},
+ {"Type":"Mobiles","img":"/assets/images/mobiles/mobile_6.jpg","name":"sumsung","Price":20000,"Rating":4,"Discount":30},
+
+ {"Type":"Toys","img":"/assets/images/toys/Toys_1.jpg","name":"Teddy","Price":20000,"Rating":4,"Discount":30},
+ {"Type":"Toys","img":"/assets/images/toys/Toys_2.jpg","name":"Robot","Price":20000,"Rating":4,"Discount":30},
+ {"Type":"Toys","img":"/assets/images/toys/Toys_3.jpg","name":"Tiger","Price":30000,"Rating":4,"Discount":30},
+ {"Type":"Toys","img":"/assets/images/toys/Toys_4.jpg","name":"Piggy","Price":40000,"Rating":2,"Discount":25},
+ {"Type":"Toys","img":"/assets/images/toys/Toys_5.jpg","name":"Elephant","Price":20000,"Rating":4,"Discount":30}
+]

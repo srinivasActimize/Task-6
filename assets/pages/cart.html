@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="/assets/css/mine.css" rel="stylesheet" />
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#" style="font-size: 40px;">Andhra Mart</a>
+
+      <form class="d-flex search-box" role="search">
+        <input class="form-control me-2" type="text" id="input-box" placeholder="Search anything" autocomplete="off" />
+        <button class="btn btn-outline-success " type="submit">Search</button>
+      </form>
+
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02"
+        aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="navbarTogglerDemo02">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active motion" aria-current="page" href="/index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link motion" href="#ex1">about us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link motion" aria-current="page" href="#">Items</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link motion" aria-current="page" href="#">Cart</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link motion" aria-current="page" href="/assets/pages/login.html">Account</a>
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </nav><br>
+    <div class="container">
+        <div class="row gap-4">
+            <div class="card col lg-3 pl-1" class="h-100" style="width: 17rem;height: 33rem;">
+            <img src="/assets/images/fashion/fashion_10.jpg" alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem">
+            <div class="card-body" id="my-card" style="padding-top:20px;">
+                <p>Dress</p>
+                <p> Product cost:<strike>150000</strike></p>
+                <p>Final price: 148500 (10% off)</p>
+                <p>Rating:<i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><i class="bi bi-star"></i></p>
+                <button type="button" class="btn btn-success">Remove item</button>
+                <button type="button" class="btn btn-success">Details</button>
+            </div>
+        </div>
+        
+         <div class="card col lg-3 px-2 column-gap-3" class="h-100" style="width: 17rem;height: 33rem;">
+            <img src="/assets/images/fashion/fashion_12.jpg" alt="img" class="img-fluid border card-img-top"
+                style="width: 16rem;height: 16rem">
+            <div class="card-body" id="my-card" style="padding-top:20px;">
+                <p>Shirt</p>
+                <p> Product cost:<strike>150000</strike></p>
+                <p>Final price: 148500 (10% off)</p>
+                <p>Rating:<i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><i class="bi bi-star"></i></p>
+                <button type="button" class="btn btn-success">Remove item</button>
+                <button type="button" class="btn btn-success">Details</button>
+            </div>
+        </div>
+         <div class="card col lg-3" class="h-100" style="width: 17rem;height: 33rem;">
+            <img src="/assets/images/mobiles/mobile_3.jpg" alt="img" class="img-fluid border card-img-top"
+                style="width: 16rem;height: 16rem">
+            <div class="card-body" id="my-card" style="padding-top:20px;">
+                <p>Redmi</p>
+                <p> Product cost:<strike>150000</strike></p>
+                <p>Final price: 148500 (10% off)</p>
+                <p>Rating:<i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><i class="bi bi-star"></i></p>
+                <button type="button" class="btn btn-success">Remove item</button>
+                <button type="button" class="btn btn-success">Details</button>
+            </div>
+        </div>
+         <div class="card col lg-3" class="h-100" style="width: 17rem;height: 33rem;">
+            <img src="/assets/images/toys/Toys_1.jpg" alt="img" class="img-fluid border card-img-top"
+                style="width: 16rem;height: 16rem">
+            <div class="card-body" id="my-card" style="padding-top:20px;">
+                <p>Teddy</p>
+                <p> Product cost:<strike>150000</strike></p>
+                <p>Final price: 148500 (10% off)</p>
+                <p>Rating:<i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><i class="bi bi-star"></i></p>
+                <button type="button" class="btn btn-success">Remove item</button>
+                <button type="button" class="btn btn-success">Details</button>
+            </div>
+        </div>
+        
+    </div>
+    <br>
+    <div class="container" style="padding-left: 480px;">
+    <a class="btn btn-primary p-1 m-2 text-center" >Proceed to payment</a>
+    <a class="btn-primary btn p-1 m-2 text-center"> Change Address </a>
+    </div>
+
+</div>
+     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  
+
+   <footer class="bd-footer py-4 py-md-5 mt-5 bg-body-tertiary">
+    <div>
+      <div class="bg-color-primary">
+        <div id="ex1">
+          Andhra Mart
+        </div>
+        <div>
+          Copyright@2025
+        </div>
+      </div>
+      <div class="text-center" style="padding-left: 90%;">
+        <a href="#">Home</a><br>
+        <a href="/assets/pages/login.html">Login</a><br>
+        <a href="#">Items</a><br>
+        <a href="/assets/pages/cart.html">cart</a>
+      </div>
+      <div>
+        <p><b>About Us</b></p>
+        <p>Andhra Mart is guided by four principles: customer obsession rather than competitor focus, passion for invention,
+          commitment to operational excellence, and long-term thinking. Andhra Mart strives to be Earth’s most
+          customer-centric company, Earth’s best employer, and Earth’s safest place to work.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
