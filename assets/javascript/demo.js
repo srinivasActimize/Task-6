@@ -30,14 +30,14 @@ function mobilefunc(data){
         card.classList.add('swiper-slide');
         let string='';
 
-         string+=`      <div class="card" class="h-100">
+         string+=`      <div class="card" class="h-100" style="padding:5px;">
                         <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem">
                         <div class="card-body" id="my-card"style="padding-top:20px;">                     
                             <p><b>${Name}</b></p>
                             <p> Product cost:<strike>${price}</strike></p>
                             <p>Final price: ${Discount} (${product.Discount}% off)</p>
                             <p>Rating:${starRepeat(product.Rating)}</p>
-                            <button type="button" class="btn btn-success">View</button>
+                            <button type="button" class="btn btn-success" onclick="modall()">Add to Cart</button>
                         </div>
                       </div>`;
                       
@@ -65,7 +65,7 @@ let F=document.getElementById("fashion");
                             <p> Product cost:<strike>${price}</strike></p>
                             <p>Final price: ${Discount} (${product.Discount}% off)</p>
                             <p>Rating:${starRepeat(product.Rating)}</p>
-                            <button type="button" class="btn btn-success">View</button>
+                            <button type="button" class="btn btn-success"onclick="modall()">Add to Cart</button>
                         </div>
                       </div>`;
                       
@@ -93,7 +93,7 @@ function toysfunc(data){
                             <p> Product cost:<strike>${price}</strike></p>
                             <p>Final price: ${Discount} (${product.Discount}% off)</p>
                             <p>Rating:${starRepeat(product.Rating)}</p>
-                            <button type="button" class="btn btn-success">View</button>
+                            <button type="button" class="btn btn-success"onclick="modall()">Add to Cart</button>
                         </div>
                       </div>`;
                       
@@ -122,7 +122,7 @@ let E=document.getElementById("elect");
                             <p> Product cost:<strike>${price}</strike></p>
                             <p>Final price: ${Discount} (${product.Discount}% off)</p>
                             <p>Rating:${starRepeat(product.Rating)}</p>
-                            <button type="button" class="btn btn-success">View</button>
+                            <button type="button" class="btn btn-success"onclick="modall()">Add to Cart</button>
                         </div>
                       </div>`;
                       
@@ -179,6 +179,13 @@ function starRepeat(star){                  // function used for getting star ra
         }
         return scr;
     }
+    
+function modall(){
+  let mod=document.getElementById("modalll");
+  let sri=new bootstrap.Modal(mod);
+  sri.show()
+}
+
 
     window.addEventListener('resize',function(){            //if resizing event occurs this function will be executed
       resetSwiper();
