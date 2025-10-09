@@ -28,14 +28,17 @@ function mobilefunc(data){
         let Name=product.name;
         let card=document.createElement("div");
         card.classList.add('swiper-slide');
+        
+        card.classList.add('pt-3');
+        card.classList.add('pb-3');
         let string='';
 
-         string+=`      <div class="card" class="h-100" style="padding:5px;">
-                        <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem">
+         string+=`      <div class="card_1" class="h-100" style="padding:5px;">
+                        <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem;border-radius:50px">
                         <div class="card-body" id="my-card"style="padding-top:20px;">                     
-                            <p><b>${Name}</b></p>
-                            <p> Product cost:<strike>${price}</strike></p>
-                            <p>Final price: ${Discount} (${product.Discount}% off)</p>
+                            <p>Product Name:<b>${Name}</b></p>
+                            <p> Product Cost:<strike>${price}</strike></p>
+                            <p>Final Price: ${Discount} (${product.Discount}% off)</p>
                             <p>Rating:${starRepeat(product.Rating)}</p>
                             <button type="button" class="btn btn-success" onclick="modall()">Add to Cart</button>
                         </div>
@@ -56,14 +59,17 @@ let F=document.getElementById("fashion");
         let Name=product.name;
         let card=document.createElement("div");
         card.classList.add('swiper-slide');
+        
+        card.classList.add('pt-3');
+        card.classList.add('pb-3');
         let stringg='';
 
-         stringg+=`      <div class="card" class="h-100">
-                        <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem">
+         stringg+=`      <div class="card_1" class="h-100">
+                        <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem;border-radius:50px">
                         <div class="card-body" id="my-card"style="padding-top:20px;">                     
-                            <p><b>${Name}</b></p>
-                            <p> Product cost:<strike>${price}</strike></p>
-                            <p>Final price: ${Discount} (${product.Discount}% off)</p>
+                            <p>Product Name:<b>${Name}</b></p>
+                            <p> Product Cost:<strike>${price}</strike></p>
+                            <p>Final Price: ${Discount} (${product.Discount}% off)</p>
                             <p>Rating:${starRepeat(product.Rating)}</p>
                             <button type="button" class="btn btn-success"onclick="modall()">Add to Cart</button>
                         </div>
@@ -84,14 +90,17 @@ function toysfunc(data){
         let Name=product.name;
         let card=document.createElement("div");
         card.classList.add('swiper-slide');
+        
+        card.classList.add('pt-3');
+        card.classList.add('pb-3');
         let stringgg='';
 
-         stringgg+=`      <div class="card" class="h-100">
-                        <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem">
+         stringgg+=`      <div class="card_1">
+                        <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem;border-radius:50px">
                         <div class="card-body" id="my-card"style="padding-top:20px;">                     
-                            <p><b>${Name}</b></p>
-                            <p> Product cost:<strike>${price}</strike></p>
-                            <p>Final price: ${Discount} (${product.Discount}% off)</p>
+                            <p>Product Name:<b>${Name}</b></p>
+                            <p> Product Cost:<strike>${price}</strike></p>
+                            <p>Final Price: ${Discount} (${product.Discount}% off)</p>
                             <p>Rating:${starRepeat(product.Rating)}</p>
                             <button type="button" class="btn btn-success"onclick="modall()">Add to Cart</button>
                         </div>
@@ -113,15 +122,17 @@ let E=document.getElementById("elect");
         let Name=product.name;
         let card=document.createElement("div");
         card.classList.add('swiper-slide');
+        card.classList.add('pt-3');
+        card.classList.add('pb-3');
         let stringggg='';
 
-         stringggg+=`      <div class="card" class="h-100">
-                        <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem">
+         stringggg+=`      <div class="card_1" class="h-100">
+                        <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem;border-radius:50px">
                         <div class="card-body" id="my-card"style="padding-top:20px;">                     
                             <p><b>${Name}</b></p>
-                            <p> Product cost:<strike>${price}</strike></p>
-                            <p>Final price: ${Discount} (${product.Discount}% off)</p>
-                            <p>Rating:${starRepeat(product.Rating)}</p>
+                            <p > Product Cost:<strike>${price}</strike></p>
+                            <p >Final Price: ${Discount} (${product.Discount}% off)</p>
+                            <p >Rating:${starRepeat(product.Rating)}</p>
                             <button type="button" class="btn btn-success"onclick="modall()">Add to Cart</button>
                         </div>
                       </div>`;
@@ -185,7 +196,6 @@ function modall(){
   let sri=new bootstrap.Modal(mod);
   sri.show()
 }
-
 
     window.addEventListener('resize',function(){            //if resizing event occurs this function will be executed
       resetSwiper();

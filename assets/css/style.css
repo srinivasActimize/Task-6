@@ -1,10 +1,19 @@
 .search-box{
-    width:400px;
+    width:300px;
     background: #fff;
-    border-radius: 3px;
+    /* border-radius: 3px; */
     margin: 2px auto 0;
     display: grid;
-    grid-template-columns: 50% 50%;
+    /* grid-template-columns: 50% 50%; */
+}
+body{
+  /* background : radial-gradient(to bottom, black ,rgb(45, 44, 44)); */
+  background-color: #007aff;
+  /* background: radial-gradient(closest-side, #171b1c, #636461, #0a0a0a); */
+  background-image: radial-gradient(rgb(177, 226, 243) 5%, rgb(136, 236, 136) 15%, rgb(115, 168, 232) 60%);
+}
+.nav_1{
+       background-color: black;
 }
 .rowww{
   display: flex;
@@ -18,6 +27,8 @@ a{
   background: transparent;
   border: 0;
   outline: 0;
+  font-size: 20px;
+  padding-left: 10px;
 }
 .fa-solid{
   width: 25px;
@@ -30,7 +41,7 @@ a{
   
     flex:1;
     height: 50px;
-    background: transparent;
+    background: none;
     border:0;
     outline: 0;
     font-size: 18px;
@@ -49,17 +60,25 @@ a{
 .img-magnifier-container {
   position:relative;
 }
-
+.mag{
+ width: 900px;
+ border-radius: 20px;
+ height: auto;
+ 
+}
 .img-magnifier-glass {
   position: absolute;
   border: 3px solid #e98809;
-  border-radius: 50%;
-  cursor: none;
+  border-radius: 20%;
+  cursor:none;
   /*Set the size of the magnifier glass:*/
   width: 200px;
   height: 200px;
 }
-
+.card_1{
+  /* border: 1px solid black; */
+  height: 430px;
+}
 .cardd{
   flex-basis: 50%;
 }
@@ -74,7 +93,7 @@ a{
     cursor: pointer;
 }
 .motion:hover{
-     border: 1px solid black;
+     border: 1px solid rgb(237, 230, 230);
      border-radius: 10px;
      color:rgb(240, 94, 3)
 }
@@ -91,21 +110,24 @@ a{
     }
 
     .swiper-slide:hover{
+      transform: scale(0.9);
       box-shadow:
         0px 10px 40px 0px
     }
-    .swiper-slide {                            /*setting styles for card*/
+    .swiper-slide {    
+      transition: 0.5s ease;                        /*setting styles for card*/
       font-size: 15px;
       display: inline-grid;
       justify-content: center;
       align-items: center;
       color: #1d1c1c;
       margin-top: 0;
+      /* height: 300px; */
       border-radius: 20px;
      }
 
     .swiper-wapper{
-        width:auto;
+        width: 200px;
         height: 220px;
         
     }
@@ -115,6 +137,7 @@ a{
     }
     p{
       font-size: 18px;
+      margin: 0;
       font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
     }
 
@@ -184,10 +207,12 @@ input[type=submit] {
 }
 
 .autocomplete-items div {
+  transform: translateX(550px);
   padding: 10px;
   cursor: pointer;
   background-color: #fff; 
   border-bottom: 1px solid #d4d4d4; 
+  width: 300px;
 }
 
 /*when hovering an item:*/

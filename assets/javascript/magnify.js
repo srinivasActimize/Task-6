@@ -1,5 +1,26 @@
 
+// magnify('imgHolder',3);
+function setImage(num){
+  let img='';
+  if(num==1){
+    img='/assets/images/mobiles/magnify_1.png';
+  }
+  else if(num==2){
+    img='/assets/images/mobiles/magnify_2.png';
+  }
+
+  let sri=document.getElementById("imgHolder");
+  sri.setAttribute("src",img);
+  
+
+  magnify('imgHolder',3);
+  
+
+}
+
+
 function magnify(imgID, zoom) {
+  
   var img, glass, w, h, bw;
   img = document.getElementById(imgID);
   /*create magnifier glass:*/
@@ -58,4 +79,5 @@ function magnify(imgID, zoom) {
     y = y - window.pageYOffset;
     return {x : x, y : y};
   }
+   e.preventDefault();
 }
