@@ -14,19 +14,19 @@
 </head>
 
 <body>
-  <nav class="navbar navbar-expand-lg sticky-top nav_1"  >
-    <div class="container-fluid">
+  <nav class="navbar navbar-expand-lg sticky-top nav_1">
+    <div class="container-fluid ">
       <a class="navbar-brand" href="#" style="font-size: 30px;color: white;">Andhra Mart</a>
 
       <!-- <form autocomplete="off" > -->
-        <div class="search-box">
-          <div class="rowww">
-            <input id="myInput" type="text" placeholder="What are you looking for..." >
-            
-            <button id="but"><i class="fa-solid fa-magnifying-glass"></i></button>
-          </div>
+      <div class="search-box " style="margin-left: 28%;">
+        <div class="rowww">
+          <input id="myInput" type="text" placeholder="What are you looking for...">
+
+          <button id="but"><i class="fa-solid fa-magnifying-glass"></i></button>
         </div>
-        <!-- <buton type="submit" style="border-radius: 8px; background-color: lightblue; padding: 10px;" >search</buton> -->
+      </div>
+      <!-- <buton type="submit" style="border-radius: 8px; background-color: lightblue; padding: 10px;" >search</buton> -->
       <!-- </form> -->
 
 
@@ -35,21 +35,24 @@
         <span class="navbar-toggler-icon"></span>
       </button>
       <div id="navbarTogglerDemo02">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0" >
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
           <li class="nav-item">
-            <a class="nav-link active motion" aria-current="page"style="color: white;" href="#">Home</a>
+            <a class="nav-link active motion" aria-current="page" style="color: white;" href="#">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link motion" href="#ex1"style="color: white;">About Us</a>
+            <a class="nav-link motion" href="#below" style="color: white;">About Us</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link motion" aria-current="page" href="/assets/pages/items.html"style="color: white;">Items</a>
+            <a class="nav-link motion" aria-current="page" href="/assets/pages/items.html"
+              style="color: white;">Items</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link motion" aria-current="page" href="/assets/pages/cart.html"style="color: white;"><i class="bi bi-cart-fill"></i></a>
+            <a class="nav-link motion" aria-current="page" href="/assets/pages/cart.html" style="color: white;"><i
+                class="bi bi-cart-fill"></i></a>
           </li>
           <li class="nav-item">
-            <a class="nav-link motion" aria-current="page" href="/assets/pages/login.html"style="color: white;">Account</a>
+            <a class="nav-link motion" aria-current="page" href="/assets/pages/login.html"
+              style="color: white;">Account</a>
           </li>
         </ul>
 
@@ -63,6 +66,8 @@
     <a class="btn btn-light motion" href="#el3">Mobiles </a>
     <a class="btn btn-light motion" href="#el4">Toys </a>
   </div>
+
+
 
   <div id="carouselExampleRide" class="carousel slide" data-bs-ride="true">
     <div class="carousel-inner">
@@ -86,10 +91,36 @@
     </button>
   </div>
   <br>
-  <div style="padding-left: 8.7%;">
-   <p style="font-size: 30px;" id="el11"> <i class="bi bi-camera"></i> Electronics</p>
+
+  
+  <div class="container" style="padding-left: 350px;">
+
+    <a href="#img1">
+      <img src="/assets/images/cards/Card_1.jpg" alt="img" class="img-fluid border card-img-top"
+                style="width: 11rem;height: 9rem;border-radius:50px">
+      <!-- <img src="/assets/images/mobiles/card_1.png"> -->
+    </a>
+    <a href="#img2">
+      <img src="/assets/images/cards/Card_2.png" alt="img" class="img-fluid border card-img-top"
+                style="width: 11rem;height: 9rem;border-radius:50px">
+      <!-- <img src="/assets/images/mobiles/card_2.png"> -->
+    </a>
+
+    <a href="#img3">
+      <img src="/assets/images/cards/Card_3.jpg" alt="img" class="img-fluid border card-img-top"
+                style="width: 11rem;height: 9rem;border-radius:50px">
+      <!-- <img src="/assets/images/mobiles/card_3.png"> -->
+    </a>
+     <a href="#img4">
+      <img src="/assets/images/cards/Card_4.jpg" alt="img" class="img-fluid border card-img-top"
+                style="width: 11rem;height: 9rem;border-radius:50px">
+      <!-- <img src="/assets/images/mobiles/card_3.png"> -->
+    </a>
+  
   </div>
+  
   <div class="container">
+    <p style="font-size: 30px;" id="el11"> <i class="bi bi-camera"></i> Electronics</p>
     <div id="swiper-body">
       <div class="swiper-container card_slider mt-3 swiper mySwiper">
         <div class="swiper-wrapper mb-5" id="elect"> </div> <!-- content will updated here from javascript -->
@@ -100,11 +131,8 @@
       </div>
     </div>
   </div>
-  <div style="padding-left: 8.7%">
-    <!-- <button class="" id="el2" disabled>Fashion</button> -->
-     <p style="font-size: 30px;" id="el2"><i class="bi bi-handbag"></i> Fashion</p>
-  </div>
   <div class="container">
+    <p style="font-size: 30px;" id="el2"><i class="bi bi-handbag"></i> Fashion</p>
     <div id="swiper-body">
       <div class="swiper-container card_slider mt-3 swiper mySwiper">
         <div class="swiper-wrapper mb-5" id="fashion"> </div> <!-- content will updated here from javascript -->
@@ -118,11 +146,8 @@
 
 
 
-  <div style="padding-left: 8.7%">
-    <p style="font-size: 30px;" id="el3"> <i class="bi bi-phone"></i> Mobiles</p>
-  </div>
-
   <div class="container">
+    <p style="font-size: 30px;" id="el3"> <i class="bi bi-phone"></i> Mobiles</p>
     <div id="swiper-body">
       <div class="swiper-container card_slider mt-3 swiper mySwiper">
         <div class="swiper-wrapper mb-5" id="mobile"> </div> <!-- content will updated here from javascript -->
@@ -134,11 +159,8 @@
     </div>
   </div>
 
-
-  <div style="padding-left: 8.7%;">
-   <p style="font-size: 40px;" id="el4"> <i class="bi bi-balloon"></i>Toys</p>
-  </div>
   <div class="container">
+    <p style="font-size: 40px;" id="el4"> <i class="bi bi-balloon"></i>Toys</p>
     <div id="swiper-body">
       <div class="swiper-container card_slider mt-3 swiper mySwiper">
         <div class="swiper-wrapper mb-5" id="toys"> </div> <!-- content will updated here from javascript -->
@@ -150,24 +172,46 @@
     </div>
   </div>
 
-<div class="modal" id="modalll" tabindex="-1">
-  <div class="modal-dialog">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title">Andhra Mart</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div class="modal-body">
-        <p>successfully added to cart</p>
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Save changes</button>
-        <a class="btn btn-primary" href="/assets/pages/cart.html">continue to Cart</a>
+  <div class="modal" id="modalll" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Andhra Mart</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>successfully added to cart</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Save changes</button>
+          <a class="btn btn-primary" href="/assets/pages/cart.html">continue to Cart</a>
+        </div>
       </div>
     </div>
   </div>
-</div>
+
+
+
+
+
+
+  <!-- lightbox container hidden with CSS -->
+  <a href="#" class="lightbox" id="img1">
+    <span style="background-image: url('/assets/images/cards/Card_1.jpg')"></span>
+    <p>shirt</p>
+  </a>
+  <a href="#" class="lightbox" id="img2">
+    <span style="background-image: url('/assets/images/cards/Card_2.png')"></span>
+  </a>
+  <a href="#" class="lightbox" id="img3">
+    <span style="background-image: url('/assets/images/cards/Card_3.jpg')"></span>
+  </a>
+  <a href="#" class="lightbox" id="img4">
+    <span style="background-image: url('/assets/images/cards/Card_4.jpg')"></span>
+  </a>
+
+
 
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
@@ -179,28 +223,42 @@
   <script src="/assets/javascript/search.js"></script>
 
 
-
   <footer class="bd-footer py-4 py-md-5 mt-5" style="background-color: black; color: white;">
-    <div>
-      <div class="bg-color-primary">
-        <div id="ex1">
-          Andhra Mart
+    <div class="container">
+      <div class="row">
+        <div class="col">
+          <h4 style="color: gray;" id="below">About</h4>
+          <span>Contact Us</span><br>
+          <span>About Us</span><br>
+          <span>Careers</span><br>
+          <span>Press</span>
         </div>
-        <div>
-          Copyright@2025
+        <div class="col">
+          <h4 style="color: gray;">Mail Us</h4>
+          <p style="font-size: 15px;">Andhra Mart Internet Private limited,</p>
+          <p style="font-size: 15px;">100 Buildings Center, </p>
+          <p style="font-size: 15px;">Outer Ring Road, Sampara Village,</p>
+          <p style="font-size: 15px;">Mandapeta,555555</p>
+          <p style="font-size: 15px;">Andhra Pradesh</p>
+        </div>
+        <div class="col">
+          <h4 style="color: gray;">Help</h4>
+          <span>Payments</span><br>
+          <span>Shipping</span><br>
+          <span>Cancellation Policy</span><br>
+          <span>FAQ</span>
+        </div>
+        <div class="col">
+          <h4 style="color: gray;">Consumer Policy</h4>
+          <span>Cancellation & Returns</span><br>
+          <span>Terms of Use</span><br>
+          <span>Security</span><br>
+          <span>EPR compliance</span>
         </div>
       </div>
-      <div class="text-center" style="padding-left: 90%;">
-        <a href="#">Home</a><br>
-        <a href="/assets/pages/login.html">Login</a><br>
-        <a href="#">Items</a><br>
-        <a href="/assets/pages/cart.html">cart</a>
-      </div>
-      <div>
-        <p><b>About Us</b></p>
-        <p>Andhra Mart is guided by four principles: customer obsession rather than competitor focus, passion for invention,
-          commitment to operational excellence, and long-term thinking. Andhra Mart strives to be Earth’s most
-          customer-centric company, Earth’s best employer, and Earth’s safest place to work.</p>
+      <div class="row pt-3" style="text-align: center;">
+        <h4>Andhra Mart</h4>
+        <span>©2025 AndhraMart.com</span>
       </div>
     </div>
   </footer>

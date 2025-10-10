@@ -13,71 +13,103 @@ function setImage(num){
   sri.setAttribute("src",img);
   
 
-  magnify('imgHolder',3);
-  
-
+  // magnify('imgHolder',3);
+  // magnify();
+magnify("imgHolder", 2);
 }
 
 
 function magnify(imgID, zoom) {
-  
-  var img, glass, w, h, bw;
-  img = document.getElementById(imgID);
-  /*create magnifier glass:*/
-  glass = document.createElement("DIV");
+  var img = document.getElementById(imgID);
+  if (!img) return;
+
+  /* Create magnifier glass: */
+  var glass = document.createElement("DIV");
   glass.setAttribute("class", "img-magnifier-glass");
-  /*insert magnifier glass:*/
+
+  /* Insert magnifier glass: */
   img.parentElement.insertBefore(glass, img);
-  /*set background properties for the magnifier glass:*/
+
+  /* Set background properties for the magnifier glass: */
   glass.style.backgroundImage = "url('" + img.src + "')";
   glass.style.backgroundRepeat = "no-repeat";
   glass.style.backgroundSize = (img.width * zoom) + "px " + (img.height * zoom) + "px";
-  bw = 3;
-  w = glass.offsetWidth / 2;
-  h = glass.offsetHeight / 2;
-  /*execute a function when someone moves the magnifier glass over the image:*/
+  var bw = 3;
+  var w = glass.offsetWidth / 2;
+  var h = glass.offsetHeight / 2;
+
+  // hide initially
+  glass.style.display = 'none';
+
+  /* Execute a function when someone moves the magnifier glass over the image: */
   glass.addEventListener("mousemove", moveMagnifier);
   img.addEventListener("mousemove", moveMagnifier);
+
+  /* show/hide on enter/leave */
+  img.addEventListener('mouseenter', function () { glass.style.display = 'block'; });
+  img.addEventListener('mouseleave', function () { glass.style.display = 'none'; });
+
   /*and also for touch screens:*/
   glass.addEventListener("touchmove", moveMagnifier);
   img.addEventListener("touchmove", moveMagnifier);
+  img.addEventListener('touchstart', function () { glass.style.display = 'block'; });
+  img.addEventListener('touchend', function () { glass.style.display = 'none'; });
 
-  
   function moveMagnifier(e) {
     var pos, x, y;
-    /*prevent any other actions that may occur when moving over the image*/
+    /* Prevent any other actions that may occur when moving over the image */
     e.preventDefault();
-    /*get the cursor's x and y positions:*/
+    /* Get the cursor's x and y positions: */
     pos = getCursorPos(e);
     x = pos.x;
     y = pos.y;
-    /*prevent the magnifier glass from being positioned outside the image:*/
-    if (x > img.width - (w / zoom)) {x = img.width - (w / zoom);}
-    if (x < w / zoom) {x = w / zoom;}
-    if (y > img.height - (h / zoom)) {y = img.height - (h / zoom);}
-    if (y < h / zoom) {y = h / zoom;}
-    /*set the position of the magnifier glass:*/
+    /* Prevent the magnifier glass from being positioned outside the image: */
+    if (x > img.width - (w / zoom)) { x = img.width - (w / zoom); }
+    if (x < w / zoom) { x = w / zoom; }
+    if (y > img.height - (h / zoom)) { y = img.height - (h / zoom); }
+    if (y < h / zoom) { y = h / zoom; }
+    /* Set the position of the magnifier glass: */
     glass.style.left = (x - w) + "px";
     glass.style.top = (y - h) + "px";
-    /*display what the magnifier glass "sees":*/
+    /* Display what the magnifier glass "sees": */
     glass.style.backgroundPosition = "-" + ((x * zoom) - w + bw) + "px -" + ((y * zoom) - h + bw) + "px";
   }
 
-
-
-
   function getCursorPos(e) {
-    var a, x = 0, y = 0;
+    var a = img.getBoundingClientRect();
     e = e || window.event;
-    /*get the x and y positions of the image:*/
-    a = img.getBoundingClientRect();
-    /*calculate the cursor's x and y coordinates, relative to the image:*/
-    x = e.pageX - a.left;
-    y = e.pageY - a.top;
-    /*consider any page scrolling:*/
-    x = x - window.pageXOffset;
-    y = y - window.pageYOffset;
-    return {x : x, y : y};
+    var clientX = (e.touches && e.touches.length) ? e.touches[0].clientX : e.clientX;
+    var clientY = (e.touches && e.touches.length) ? e.touches[0].clientY : e.clientY;
+    var x = clientX - a.left;
+    var y = clientY - a.top;
+    return { x: x, y: y };
   }
-   e.preventDefault();
 }
+
+// Expose a helper to change the main image and update magnifier
+function setMagnifierImage(imgSelector, src, zoom) {
+  const img = document.querySelector(imgSelector);
+  if (!img) return;
+  img.src = src;
+  // remove existing glass (if any) and recreate magnifier to update background size
+  const oldGlass = img.parentElement.querySelector('.img-magnifier-glass');
+  if (oldGlass) oldGlass.remove();
+  // re-init magnifier for the image
+  magnify(img.id, zoom || 2);
+}
+
+// Wire thumbnail clicks (if the page has them)
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.thumb').forEach(function (t) {
+    t.addEventListener('click', function () {
+      const src = this.dataset.src || this.src;
+      setMagnifierImage('#myimage', src, 2);
+      // update main product title/price if data attributes provided
+      const title = this.dataset.title;
+      if (title) {
+        const el = document.getElementById('product-title');
+        if (el) el.textContent = title;
+      }
+    });
+  });
+});

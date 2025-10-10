@@ -214,7 +214,7 @@ let mod=document.getElementById("exampleModal");
 
 
 function login(){
-    let doc=document.getElementById("demo");
+    let doc=document.getElementById("data");
     doc.innerHTML=`<div class="container" style="width:400px;" >             <!--container used for form structure-->
         <form id="demo"  novalidate autocomplete="off" style="padding: 30px;" class="bg-light border border-1 rounded-3">
         

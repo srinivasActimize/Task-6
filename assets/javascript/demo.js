@@ -36,8 +36,8 @@ function mobilefunc(data){
          string+=`      <div class="card_1" class="h-100" style="padding:5px;">
                         <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem;border-radius:50px">
                         <div class="card-body" id="my-card"style="padding-top:20px;">                     
-                            <p>Product Name:<b>${Name}</b></p>
-                            <p> Product Cost:<strike>${price}</strike></p>
+                            <p><b>${Name}</b></p>
+                            <p>Cost:<strike>${price}</strike></p>
                             <p>Final Price: ${Discount} (${product.Discount}% off)</p>
                             <p>Rating:${starRepeat(product.Rating)}</p>
                             <button type="button" class="btn btn-success" onclick="modall()">Add to Cart</button>
@@ -67,8 +67,8 @@ let F=document.getElementById("fashion");
          stringg+=`      <div class="card_1" class="h-100">
                         <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem;border-radius:50px">
                         <div class="card-body" id="my-card"style="padding-top:20px;">                     
-                            <p>Product Name:<b>${Name}</b></p>
-                            <p> Product Cost:<strike>${price}</strike></p>
+                            <p><b>${Name}</b></p>
+                            <p>Cost:<strike>${price}</strike></p>
                             <p>Final Price: ${Discount} (${product.Discount}% off)</p>
                             <p>Rating:${starRepeat(product.Rating)}</p>
                             <button type="button" class="btn btn-success"onclick="modall()">Add to Cart</button>
@@ -98,8 +98,8 @@ function toysfunc(data){
          stringgg+=`      <div class="card_1">
                         <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem;border-radius:50px">
                         <div class="card-body" id="my-card"style="padding-top:20px;">                     
-                            <p>Product Name:<b>${Name}</b></p>
-                            <p> Product Cost:<strike>${price}</strike></p>
+                            <p><b>${Name}</b></p>
+                            <p>Cost:<strike>${price}</strike></p>
                             <p>Final Price: ${Discount} (${product.Discount}% off)</p>
                             <p>Rating:${starRepeat(product.Rating)}</p>
                             <button type="button" class="btn btn-success"onclick="modall()">Add to Cart</button>
@@ -130,7 +130,7 @@ let E=document.getElementById("elect");
                         <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem;border-radius:50px">
                         <div class="card-body" id="my-card"style="padding-top:20px;">                     
                             <p><b>${Name}</b></p>
-                            <p > Product Cost:<strike>${price}</strike></p>
+                            <p > Cost:<strike>${price}</strike></p>
                             <p >Final Price: ${Discount} (${product.Discount}% off)</p>
                             <p >Rating:${starRepeat(product.Rating)}</p>
                             <button type="button" class="btn btn-success"onclick="modall()">Add to Cart</button>
