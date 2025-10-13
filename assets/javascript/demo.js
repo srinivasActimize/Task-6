@@ -8,13 +8,16 @@ async function item() {
     let toy=data.filter(tem=>tem.Type==='Toys');
     let fas=data.filter(te=>te.Type==='Fashion');
     let mob=data.filter(t=>t.Type==='Mobiles');
+                       //function used for resetting swiper
+       
 
     mobilefunc(mob);
     toysfunc(toy);
     fashionfunc(fas);
     electfunc(el);
-    
+
     resetSwiper();
+    resetSwiper1();
 
 }
 
@@ -31,6 +34,9 @@ function mobilefunc(data){
         
         card.classList.add('pt-3');
         card.classList.add('pb-3');
+        
+        card.classList.add('col-sm-12');
+        card.classList.add('col-md-4');
         let string='';
 
          string+=`      <div class="card_1" class="h-100" style="padding:5px;">
@@ -46,10 +52,10 @@ function mobilefunc(data){
                       
         card.innerHTML=string;                    //string in temp variable will be assigned to card for DOM update
         m.appendChild(card);
-        });
-        // resetSwiper();
+      });   
 
 }
+
 function fashionfunc(data){
 let F=document.getElementById("fashion");
     F.innerHTML='';
@@ -62,9 +68,12 @@ let F=document.getElementById("fashion");
         
         card.classList.add('pt-3');
         card.classList.add('pb-3');
+        
+        card.classList.add('col-sm-12');
+        card.classList.add('col-md-4');
         let stringg='';
 
-         stringg+=`      <div class="card_1" class="h-100">
+         stringg=`      <div class="card_1" class="h-100">
                         <img src="${product.img}"  alt="img" class="img-fluid border card-img-top" style="width: 16rem;height: 16rem;border-radius:50px">
                         <div class="card-body" id="my-card"style="padding-top:20px;">                     
                             <p><b>${Name}</b></p>
@@ -74,13 +83,12 @@ let F=document.getElementById("fashion");
                             <button type="button" class="btn btn-success"onclick="modall()">Add to Cart</button>
                         </div>
                       </div>`;
-                      
         card.innerHTML=stringg;                    //string in temp variable will be assigned to card for DOM update
         F.appendChild(card);
-        });
-        // resetSwiper();
-
+      });
+      
 }
+
 function toysfunc(data){
     let T=document.getElementById("toys");
     T.innerHTML='';
@@ -93,6 +101,9 @@ function toysfunc(data){
         
         card.classList.add('pt-3');
         card.classList.add('pb-3');
+        
+        card.classList.add('col-sm-12');
+        card.classList.add('col-md-4');
         let stringgg='';
 
          stringgg+=`      <div class="card_1">
@@ -108,8 +119,9 @@ function toysfunc(data){
                       
         card.innerHTML=stringgg;                    //string in temp variable will be assigned to card for DOM update
         T.appendChild(card);
-        });
-        // resetSwiper();
+        
+      });
+        
 
 }
 function electfunc(data){
@@ -124,6 +136,8 @@ let E=document.getElementById("elect");
         card.classList.add('swiper-slide');
         card.classList.add('pt-3');
         card.classList.add('pb-3');
+        card.classList.add('col-sm-12');
+        card.classList.add('col-md-4');
         let stringggg='';
 
          stringggg+=`      <div class="card_1" class="h-100">
@@ -139,8 +153,10 @@ let E=document.getElementById("elect");
                       
         card.innerHTML=stringggg;                    //string in temp variable will be assigned to card for DOM update
         E.appendChild(card);
-        });
-        // resetSwiper();
+        
+      });
+      // resetSwiper4();
+       
 }
 
 
@@ -170,9 +186,66 @@ function starRepeat(star){                  // function used for getting star ra
           nextEl: ".swiper-button-next",
           prevEl: ".swiper-button-prev",
         },
-      });
+      }); 
     }
 
+    function resetSwiper1() {                        //function used for resetting swiper
+       if (window.swiperInstance) {
+        window.swiperInstance.destroy();
+      }
+      window.swiperInstance = new Swiper(".mySwiper1", {
+        slidesPerView: slidersCount(),
+        spaceBetween: 30,
+        freeMode:true,
+        navigation: {
+          nextEl: ".swiper-button-next1",
+          prevEl: ".swiper-button-prev1",
+        },
+      }); 
+    }
+
+    // function resetSwiper2() {                        //function used for resetting swiper
+    //    if (window.swiperInstance) {
+    //     window.swiperInstance.destroy();
+    //   }
+    //   window.swiperInstance = new Swiper(".mySwiper2", {
+    //     slidesPerView: slidersCount(),
+    //     spaceBetween: 30,
+    //     freeMode:true,
+    //     navigation: {
+    //       nextEl: ".swiper-button-next",
+    //       prevEl: ".swiper-button-prev",
+    //     },
+    //   });
+    // }
+    // function resetSwiper3() {                        //function used for resetting swiper
+    //    if (window.swiperInstance) {
+    //     window.swiperInstance.destroy();
+    //   }
+    //   window.swiperInstance = new Swiper(".mySwiper3", {
+    //     slidesPerView: slidersCount(),
+    //     spaceBetween: 30,
+    //     freeMode:true,
+    //     navigation: {
+    //       nextEl: ".swiper-button-next",
+    //       prevEl: ".swiper-button-prev",
+    //     },
+    //   });
+    // }
+    // function resetSwiper4() {                        //function used for resetting swiper
+    //    if (window.swiperInstance) {
+    //     window.swiperInstance.destroy();
+    //   }
+    //   window.swiperInstance = new Swiper(".mySwiper4", {
+    //     slidesPerView: slidersCount(),
+    //     spaceBetween: 30,
+    //     freeMode:true,
+    //     navigation: {
+    //       nextEl: ".swiper-button-next",
+    //       prevEl: ".swiper-button-prev",
+    //     },
+    //   });
+    // }
     function slidersCount(){                            //function used for setting number of slides for different devices.
         var len=window.innerWidth;
         var scr;
@@ -183,7 +256,7 @@ function starRepeat(star){                  // function used for getting star ra
           scr=2;
         }
         else if(len>=992&&len<1200){
-          scr=3;
+          scr=3;  
         }
         else{
           scr=4;
@@ -197,6 +270,20 @@ function modall(){
   sri.show()
 }
 
-    window.addEventListener('resize',function(){            //if resizing event occurs this function will be executed
+window.addEventListener('resize',function(){            //if resizing event occurs this function will be executed
       resetSwiper();
+      resetSwiper1();
     });
+ 
+
+function  bill(){
+     document.getElementById('bill').innerHTML=`<div style="background-color:white;margin-left:30%;width:20rem;">
+  <p>Price(4 items):     45000</p>
+  <p>Discount:           -29000</p>
+  <p>GST:                 79</p>
+  <p>---------------------------</p>
+  <p>Total amount:        16079</p>
+  <p>---------------------------</p>
+</div>`
+
+    }

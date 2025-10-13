@@ -5,12 +5,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>work demo</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+
   <link href="/assets/css/style.css" rel="stylesheet" />
-  <script src="https://kit.fontawesome.com/c26c6c7d07.js" crossorigin="anonymous"></script>
+  
 </head>
 
 <body>
@@ -32,10 +36,11 @@
 
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02"
         aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
+        <span class="navbar-toggler-icon" style="background-color: white;"></span>
       </button>
       <div id="navbarTogglerDemo02">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 " style="position: relative; display: flex;" >
+          
           <li class="nav-item">
             <a class="nav-link active motion" aria-current="page" style="color: white;" href="#">Home</a>
           </li>
@@ -52,20 +57,13 @@
           </li>
           <li class="nav-item">
             <a class="nav-link motion" aria-current="page" href="/assets/pages/login.html"
-              style="color: white;">Account</a>
+              style="color: white;"><i class="bi bi-person-circle"></i></a>
           </li>
         </ul>
 
       </div>
     </div>
   </nav>
-
-  <div class="text-center m-4">
-    <a class="btn btn-light motion" href="#el11">Electronics</a>
-    <a class="btn btn-light motion" href="#el2">Fashion</a>
-    <a class="btn btn-light motion" href="#el3">Mobiles </a>
-    <a class="btn btn-light motion" href="#el4">Toys </a>
-  </div>
 
 
 
@@ -93,7 +91,7 @@
   <br>
 
   
-  <div class="container" style="padding-left: 350px;">
+  <div class="container" style="padding-left: 23%;">
 
     <a href="#img1">
       <img src="/assets/images/cards/Card_1.jpg" alt="img" class="img-fluid border card-img-top"
@@ -118,84 +116,42 @@
     </a>
   
   </div>
+
   
-  <div class="container">
-    <p style="font-size: 30px;" id="el11"> <i class="bi bi-camera"></i> Electronics</p>
-    <div id="swiper-body">
-      <div class="swiper-container card_slider mt-3 swiper mySwiper">
-        <div class="swiper-wrapper mb-5" id="elect"> </div> <!-- content will updated here from javascript -->
+  <!-- <div class="text-center m-4">
+    <a class="btn btn-light motion" onclick="myfunc('electronics')">Electronics</a>
+    <a class="btn btn-light motion" onclick="myfunc('Fashion')">Fashion</a>
+    <a class="btn btn-light motion" onclick="myfunc('Mobiles')">Mobiles </a>
+    <a class="btn btn-light motion" onclick="myfunc('Toys')">Toys </a>
+  </div> -->
+  
+<div class="btn-group text-center m-4" style="padding-left: 10%; " role="group" aria-label="Basic radio toggle button group">
+  <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off" checked>
+  <label class="btn btn-outline-primary" for="btnradio1" style="font-size: 25px" onclick="myfunc('electronics')">Electronics</label>
 
-        <div class="swiper-pagination"></div>
-        <div class="swiper-button-prev swiper-navigation"></div>
-        <div class="swiper-button-next swiper-navigation"></div>
-      </div>
-    </div>
-  </div>
-  <div class="container">
-    <p style="font-size: 30px;" id="el2"><i class="bi bi-handbag"></i> Fashion</p>
-    <div id="swiper-body">
-      <div class="swiper-container card_slider mt-3 swiper mySwiper">
-        <div class="swiper-wrapper mb-5" id="fashion"> </div> <!-- content will updated here from javascript -->
+  <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off">
+  <label class="btn btn-outline-secondary" for="btnradio2"style="font-size: 25px" onclick="myfunc('Fashion')">Fashion</label>
 
-        <div class="swiper-pagination"></div>
-        <div class="swiper-button-prev swiper-navigation"></div>
-        <div class="swiper-button-next swiper-navigation"></div>
-      </div>
-    </div>
-  </div>
+  <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off">
+  <label class="btn btn-outline-success" for="btnradio3"style="font-size: 25px" onclick="myfunc('Mobiles')">Mobiles </label>
+
+   <input type="radio" class="btn-check" name="btnradio" id="btnradio4" autocomplete="off">
+  <label class="btn btn-outline-danger" for="btnradio4"style="font-size: 25px" onclick="myfunc('Toys')">Toys</label>
+</div>
 
 
-
-  <div class="container">
-    <p style="font-size: 30px;" id="el3"> <i class="bi bi-phone"></i> Mobiles</p>
-    <div id="swiper-body">
-      <div class="swiper-container card_slider mt-3 swiper mySwiper">
-        <div class="swiper-wrapper mb-5" id="mobile"> </div> <!-- content will updated here from javascript -->
-
-        <div class="swiper-pagination"></div>
-        <div class="swiper-button-prev swiper-navigation"></div>
-        <div class="swiper-button-next swiper-navigation"></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="container">
-    <p style="font-size: 40px;" id="el4"> <i class="bi bi-balloon"></i>Toys</p>
-    <div id="swiper-body">
-      <div class="swiper-container card_slider mt-3 swiper mySwiper">
-        <div class="swiper-wrapper mb-5" id="toys"> </div> <!-- content will updated here from javascript -->
-
-        <div class="swiper-pagination"></div>
-        <div class="swiper-button-prev swiper-navigation"></div>
-        <div class="swiper-button-next swiper-navigation"></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="modal" id="modalll" tabindex="-1">
-    <div class="modal-dialog">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h5 class="modal-title">Andhra Mart</h5>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+<div class="container">
+        <div id="swiper-body">
+            <div class="swiper-container card_slider mt-5 swiper mySwiper">
+              <div class="swiper-wrapper mb-5" id="containerr11"> </div>    <!-- content will updated here from javascript -->
+ 
+              <div class="swiper-pagination"></div>
+              <div class="swiper-button-prev swiper-navigation"></div>
+              <div class="swiper-button-next swiper-navigation"></div>
+            </div>
         </div>
-        <div class="modal-body">
-          <p>successfully added to cart</p>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Save changes</button>
-          <a class="btn btn-primary" href="/assets/pages/cart.html">continue to Cart</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-
-
-
-
-
+</div>
+  
   <!-- lightbox container hidden with CSS -->
   <a href="#" class="lightbox" id="img1">
     <span style="background-image: url('/assets/images/cards/Card_1.jpg')"></span>
@@ -211,29 +167,48 @@
     <span style="background-image: url('/assets/images/cards/Card_4.jpg')"></span>
   </a>
 
+  <div class="modal" id="modalll" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Andhra Mart</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button> 
+        </div>
+        <div class="modal-body">
+          <p>successfully added to cart</p> 
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Save changes</button>
+          <a class="btn btn-primary" href="/assets/pages/cart.html">continue to Cart</a>
+        </div>
+      </div>
+    </div>
+  </div>
 
 
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  
   <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-    crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
-  <script src="/assets/javascript/demo.js"></script>
+  <!-- <script src="/assets/javascript/script.js"></script> -->
+  <script src="/assets/javascript/script.js"></script>
   <script src="/assets/javascript/search.js"></script>
-
+  <script src="https://kit.fontawesome.com/c26c6c7d07.js" crossorigin="anonymous"></script>  
 
   <footer class="bd-footer py-4 py-md-5 mt-5" style="background-color: black; color: white;">
     <div class="container">
       <div class="row">
-        <div class="col">
+        <div class="col-sm-3">
           <h4 style="color: gray;" id="below">About</h4>
           <span>Contact Us</span><br>
           <span>About Us</span><br>
           <span>Careers</span><br>
           <span>Press</span>
         </div>
-        <div class="col">
+        <div class="col-sm-3">
           <h4 style="color: gray;">Mail Us</h4>
           <p style="font-size: 15px;">Andhra Mart Internet Private limited,</p>
           <p style="font-size: 15px;">100 Buildings Center, </p>
@@ -241,14 +216,14 @@
           <p style="font-size: 15px;">Mandapeta,555555</p>
           <p style="font-size: 15px;">Andhra Pradesh</p>
         </div>
-        <div class="col">
+        <div class="col-sm-3">
           <h4 style="color: gray;">Help</h4>
           <span>Payments</span><br>
           <span>Shipping</span><br>
           <span>Cancellation Policy</span><br>
           <span>FAQ</span>
         </div>
-        <div class="col">
+        <div class="col-sm-3">
           <h4 style="color: gray;">Consumer Policy</h4>
           <span>Cancellation & Returns</span><br>
           <span>Terms of Use</span><br>

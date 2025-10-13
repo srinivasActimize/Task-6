@@ -1,10 +1,15 @@
+
+
 signup();
+console.log('dd')
 
 function signup(){
     let doc= document.getElementById("data");
 
     doc.innerHTML=`<div class="container">             <!--container used for form structure-->
+       
         <form id="demo"  novalidate autocomplete="off" style="padding: 30px;" class="bg-light border border-1 rounded-3">
+         <h2>Signup Form:</h2><br>
         <div class="row">
             <div class="col-md-6 col-sm-12">        <!--row and col used for responsive design-->
                       Your Name
@@ -39,10 +44,10 @@ function signup(){
                <p id="mobile" class="text-danger"><br></p>
             </div>
             <p id="default"></p>
-           <div class="d-grid gap-2 col-2 mx-auto">
-                      <button class="btn btn-primary" type="button" onclick="signup2()">Save</button>
-                
-             </div>
+            <div class="d-grid gap-2 col-2 mx-auto" style="display:grid; grid-template-columns:50% 50%;">
+                <div><button class="btn btn-primary" type="button" onclick="signup2()">Save</button></div>
+                <div> <a class="btn btn-success" onclick="login()">login</a> </div>
+            </div>
             </div>
          </form>
     </div>
@@ -217,7 +222,7 @@ function login(){
     let doc=document.getElementById("data");
     doc.innerHTML=`<div class="container" style="width:400px;" >             <!--container used for form structure-->
         <form id="demo"  novalidate autocomplete="off" style="padding: 30px;" class="bg-light border border-1 rounded-3">
-        
+        <h2> Login Form: </h2><br>
             <div>
                     Email: <input id="mail2"  type="email" class="form-control border border-secondary mt-2" placeholder="email" aria-label="email">        <!--for email-->
                     <p id="mail" class="text-danger"><br></p>
@@ -228,8 +233,58 @@ function login(){
                          <br>
                         <p id="pass1" class="text-danger"></p><br>
                  <div class="d-grid gap-2 col-6 mx-auto">
-                    <button class="btn btn-danger" type="button" > forgot passwordd</button>
-                      <button class="btn btn-primary" type="button" onclick="login2()">Login</button>
+                    
+                      
+                      
+                      
+                         <div class="d-grid gap-2  mx-auto" style="display:grid; grid-template-columns:30% 40% 30%;">
+                                <div><button class="btn btn-primary" type="button" onclick="login2()">Login</button></div>
+                                <button class="btn btn-danger" type="button" > forgot password</button>
+                                 <div><a class="btn btn-primary"  onclick="signup()">signup</a></div>
+                         </div>
                 
              </div>`
+}
+
+
+let stars = 
+    document.getElementsByClassName("star");
+let output = 
+    document.getElementById("sri");
+
+// Funtion to update rating
+function gfg(n) {
+    remove();
+    for (let i = 0; i < n; i++) {
+        if (n == 1) {
+            cls = "one";
+            output.innerHTML='😔';
+        }
+        else if (n == 2){ 
+            cls = "two";
+            output.innerHTML='😢';
+        }
+        else if (n == 3) {
+            cls = "three";
+            output.innerHTML='🙂';
+        }
+        else if (n == 4) {
+            cls = "four";
+            output.innerHTML='😁';
+        }
+        else if (n == 5){
+             cls = "five";
+             output.innerHTML='😍';
+        }
+        stars[i].className = "star " + cls;
+    }
+    
+}
+// To remove the pre-applied styling
+function remove() {
+    let i = 0;
+    while (i < 5) {
+        stars[i].className = "star";
+        i++;
+    }
 }

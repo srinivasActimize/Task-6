@@ -31,6 +31,10 @@ a{
   padding-left: 10px;
   
 }
+my-button.click-effect {
+      background-color: red;
+      color: white;
+    }
 .fa-solid{
   width: 25px;
   color: #555;
@@ -98,6 +102,10 @@ a{
      border-radius: 10px;
      color:rgb(240, 94, 3)
 }
+.motion.click-effect {
+      background-color: red;
+      color: white;
+    }
 
     .swiper {  
       width: 100%;
@@ -263,4 +271,48 @@ input[type=submit] {
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
+}
+
+.card {
+  max-width: 33rem;
+  background: #fff;
+  margin: 0 1rem;
+  padding: 1rem;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  border-radius: 0.5rem;
+}
+.star {
+  font-size: 5vh;
+  cursor: pointer;
+}
+.star:hover{
+  
+  color: #c9f056;
+}
+.one {
+  color: rgb(255, 0, 0);
+}
+.two {
+  color: rgb(255, 106, 0);
+}
+.three {
+  color: rgb(251, 255, 120);
+}
+.four {
+  color: rgb(255, 255, 0);
+}
+.five {
+  color: rgb(24, 159, 14);
+}
+
+.swiper-button-prev{
+  background-color: rgba(255, 255, 255, 0.936);
+  height: 50px;
+  border-radius: 10px;
+}
+.swiper-button-next{
+  background-color: rgba(255, 255, 255, 0.952);
+  height: 50px;
+  border-radius: 10px;
 }

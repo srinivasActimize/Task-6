@@ -29,7 +29,7 @@
         <!-- <buton type="submit" style="border-radius: 8px; background-color: lightblue; padding: 10px;" >search</buton> -->
       <!-- </form> -->
 
-
+ 
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02"
         aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
@@ -49,7 +49,7 @@
             <a class="nav-link motion" aria-current="page" href="/assets/pages/cart.html"style="color: white;"><i class="bi bi-cart-fill"></i></a>
           </li>
           <li class="nav-item">
-            <a class="nav-link motion" aria-current="page" href="/assets/pages/login.html"style="color: white;">Account</a>
+            <a class="nav-link motion" aria-current="page" href="/assets/pages/login.html"style="color: white;"><i class="bi bi-person-circle"></i></a>
           </li>
         </ul>
 
@@ -57,45 +57,30 @@
     </div>
   </nav>    
 
-
-  
-          <div class="container containerr">
-            <div class="rating">
-              <input type="radio" name="rating" id="star-1" class="rating-radio" value="1">
-              <label for="star-1"><i class="fa-solid fa-star"></i></label>
-
-               <input type="radio" name="rating" id="star-2" class="rating-radio" value="2">
-              <label for="star-2"><i class="fa-solid fa-star"></i></label>
-
-               <input type="radio" name="rating" id="star-3" class="rating-radio" value="3">
-              <label for="star-3"><i class="fa-solid fa-star"></i></label>
-
-               <input type="radio" name="rating" id="star-4" class="rating-radio" value="4">
-              <label for="star-4"><i class="fa-solid fa-star"></i></label>
-
-               <input type="radio" name="rating" id="star-5" class="rating-radio" value="5">
-              <label for="star-5"><i class="fa-solid fa-star"></i></label>
-            </div>
-          </div>
-
-          <div style="text-align: center;" class="mt-5">
-            <a class="btn btn-primary"  onclick="signup()">signup</a>
-            <a class="btn btn-success" onclick="login()">login</a>
-          </div><br>
+          <br><br>
           <p id="data" ></p>
 <!-- Modal -->
 <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
   <div class="modal-dialog">
     <div class="modal-content">
       <div class="modal-header">
-        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <h1 class="modal-title fs-5" id="exampleModalLabel">registered successfully</h1>
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">
        <p class="text-success">Congratulations!!!</p>                   <!--modal for success message-->
        <p> You have successfully validated the form</p>
 
-       
+       <div>
+      <h6 style="margin-bottom: 0;">Give us your rating :</h6>
+        <span onclick="gfg(1)" class="star">★</span>
+        <span onclick="gfg(2)" class="star">★</span>
+        <span onclick="gfg(3)" class="star">★</span>
+        <span onclick="gfg(4)" class="star">★</span>
+        <span onclick="gfg(5)" class="star">★</span>
+        <span id="sri" style="font-size: 20px;"></span>
+    </div>
+
        <a onclick="signup()" data-bs-dismiss="modal" style="text-decoration: underline; color: tomato;">Click here to fill again</a>
       </div>
       <div class="modal-footer">
