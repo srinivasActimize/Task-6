@@ -5,7 +5,7 @@ myfunc("electronics");
 async function myfunc(msg) {
   try {
     // fetching json file
-    let response = await fetch("/assets/json/mart.json");
+    let response = await fetch("../../assets/json/mart.json");
     let prods = await response.json();
     console.log("Fetched data:", prods);
     //getting element from html using container11

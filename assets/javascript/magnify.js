@@ -3,10 +3,10 @@
 function setImage(num){
   let img='';
   if(num==1){
-    img='/assets/images/mobiles/magnify_1.png';
+    img='../../assets/images/mobiles/magnify_1.png';
   }
   else if(num==2){
-    img='/assets/images/mobiles/magnify_2.png';
+    img='../../assets/images/mobiles/magnify_2.png';
   }
 
   let sri=document.getElementById("imgHolder");
