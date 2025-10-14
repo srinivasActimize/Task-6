@@ -1,5 +1,5 @@
 
-// magnify('imgHolder',3);
+// this function will be executed when user switching images. using imgHolder id image will be updated.
 function setImage(num){
   let img='';
   if(num==1){
@@ -12,13 +12,10 @@ function setImage(num){
   let sri=document.getElementById("imgHolder");
   sri.setAttribute("src",img);
   
-
-  // magnify('imgHolder',3);
-  // magnify();
 magnify("imgHolder", 2);
 }
 
-
+// this function will create glass for zooming the image 
 function magnify(imgID, zoom) {
   var img = document.getElementById(imgID);
   if (!img) return;

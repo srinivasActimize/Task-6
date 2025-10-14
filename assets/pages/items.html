@@ -14,110 +14,109 @@
 </head>
 
 <body>
-  <nav class="navbar navbar-expand-lg sticky-top nav_1"  >
+  <!-- Navbar starts -->
+  <nav class="navbar navbar-expand-lg sticky-top nav_1">
     <div class="container-fluid">
       <a class="navbar-brand" href="#" style="font-size: 30px;color: white;">Andhra Mart</a>
 
-      <!-- <form autocomplete="off" > -->
-        <div class="search-box">
-          <div class="rowww">
-            <input id="myInput" type="text" placeholder="What are you looking for..." >
-            <button id="but"><i class="fa-solid fa-magnifying-glass"></i></button>
-          </div>
-        </div>
-        <!-- <buton type="submit" style="border-radius: 8px; background-color: lightblue; padding: 10px;" >search</buton> -->
-      <!-- </form> -->
-
-
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02"
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02"
         aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
+        <span class="navbar-toggler-icon"style="background-color: white;"></span>
       </button>
-      <div id="navbarTogglerDemo02">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0" >
-          <li class="nav-item">
-            <a class="nav-link active motion" aria-current="page"style="color: white;" href="/index.html">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link motion" href="#ex1"style="color: white;">about us</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link motion" aria-current="page" href="/assets/pages/items.html"style="color: white;">Items</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link motion" aria-current="page" href="/assets/pages/cart.html"style="color: white;"><i class="bi bi-cart-fill"></i></a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link motion" aria-current="page" href="/assets/pages/login.html"style="color: white;"><i class="bi bi-person-circle"></i></a>
-          </li>
-        </ul>
 
+      <div class="search-box">
+        <div class="rowww">
+          <input id="myInput" type="text" placeholder="What are you looking for...">
+          <button id="but"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+      </div>
+      
+      
+     <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+        <ul class="navbar-nav ms-auto">
+          <!-- nav items -->
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active motion" aria-current="page" style="color: white;" href="/index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link motion" aria-current="page" href="/assets/pages/items.html"
+                style="color: red;">Items</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link motion" aria-current="page" href="/assets/pages/cart.html" style="color: white;"><i
+                  class="bi bi-cart-fill"></i></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link motion" aria-current="page" href="/assets/pages/login.html" style="color: white;"><i
+                  class="bi bi-person-circle"></i></a>
+            </li>
+          </ul>
+
+        </ul>
       </div>
     </div>
   </nav>
-  <!-- 
-  <div class="img-magnifier-container">
-    <img id="myimage" src="/assets/images/mobiles/magnify_2.png" width="400" height="400">
-  </div> -->
+  <!-- NavBar ends -->
   <br><br>
-  <div class="container mag"
-    style="background-color: #fff;border: 1px solid black;display: grid;grid-template-columns: 30% 70%;color: #000a0e;">
 
-    <div class="card col img-magnifier-container pt-1 mt-1" class="h-100" style="width: 16rem;height: 30rem;">
-      <img src="/assets/images/mobiles/magnify_1.png" id="imgHolder" alt="img" class="img-fluid "
-        style="width: 18rem;height:19rem">
-      <div style="display: grid; grid-template-columns: 50% 50%;border: 1px solid rgb(56, 51, 51);" class="mt-5">
-        <div style="border: 1px solid black;">
-          <img src="/assets/images/mobiles/magnify_1.png" style="width: 80px; height: 100px; cursor: pointer;" onclick="setImage('1')">
-        </div>
-        <div style="border: 1px solid black;">
-          <img src="/assets/images/mobiles/magnify_2.png" style="width: 90px; height: 100px;cursor: pointer;" onclick="setImage('2')">
+<!-- Image for zooming and images for switching the item. imgHolder id used for DOM -->
+  <div class="container mag">
+    <div class="row justify-content-center">
+      <div class="col-lg-2 col-sm-12 img-magnifier-container">
+        <img src="/assets/images/mobiles/magnify_1.png" id="imgHolder" alt="img" class="img-fluid "
+          style="width: 18rem;height:19rem">
+        <div style="display: grid; grid-template-columns: 50% 50%;border: 1px solid rgb(56, 51, 51);" class="mt-5">
+          <div style="border: 1px solid black;">
+            <img src="/assets/images/mobiles/magnify_1.png" style="width: 80px; height: 100px; cursor: pointer;"
+              onclick="setImage('1')">
+          </div>
+          <div style="border: 1px solid black;">
+            <img src="/assets/images/mobiles/magnify_2.png" style="width: 90px; height: 100px;cursor: pointer;"
+              onclick="setImage('2')">
+          </div>
         </div>
       </div>
+
+        <!-- Details -->
+      <div class="col-lg-6 col-sm-12 ">
+        <p style="font-size:3rem;margin-bottom: 0px;"><b>Product Name: </b>Iphone 16</p><br>
+        <p>Rating:<i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+            class="bi bi-star-fill"></i><i class="bi bi-star"></i></i></p>
+        <ul>
+          <li>
+            Get 25% Discount on using myVillage credit card
+          </li>
+          <li>
+            Get 30% Discount on using flipcart credit card
+          </li>
+          <li>
+            use paytm's buy now pay later option here
+          </li>
+        </ul><br>
+
+        <p style="font-size:2rem;"> Product cost:<strike>150000</strike></p>
+        <p style="font-size:2rem;">Final price: 148500 (10% off)</p>
+        <button type="button" class="btn btn-danger">Remove item</button>
+        <button type="button" class="btn btn-success">Details</button>
+      </div>
+
     </div>
-    
-    <div id="my-card" style="width: 100%;height: 18rem;padding-left: 25px;  margin-left: 20px;border-radius: 20px;" class="pt-3 mt-5 ">
-      <p style="font-size:3rem;margin-bottom: 0px;"><b>Product Name: </b>Iphone 16</p><br> 
-      <p>Rating:<i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
-          class="bi bi-star-fill"></i><i class="bi bi-star"></i></i></p>
-      <ul>
-        <li>
-           Get 25% Discount on using myVillage credit card
-        </li>
-        <li>
-          Get 30% Discount on using flipcart credit card
-        </li>
-        <li>
-          use paytm's buy now pay later option here
-        </li>
-      </ul><br>
-      
-      <p style="font-size:2rem;"> Product cost:<strike>150000</strike></p>
-      <p style="font-size:2rem;">Final price: 148500 (10% off)</p>
-<!--       
-      <p style="font-size:1rem;"> Get 25% Discount on using myVillage credit card</p>
-      <p style="font-size:1rem;"> Get 30% Discount on using flipcart credit card</p>
-      <p style="font-size:1rem;"> use paytm's buy now pay later option here</p>
-      <p style="font-size:1rem;"> Product cost:<strike>150000</strike></p>
-      <p>Final price: 148500 (10% off)</p> -->
-      
-      <button type="button" class="btn btn-danger">Remove item</button>
-      <button type="button" class="btn btn-success">Details</button>
-    </div>
-    
+  </div>
   </div>
 
-<footer class="bd-footer py-4 py-md-5 mt-5" style="background-color: black; color: white;">
+<!-- Footer starts -->
+ <footer class="bd-footer py-4 py-md-5 mt-5" style="background-color: black; color: white;">
     <div class="container">
       <div class="row">
-        <div class="col">
+        <div class="col-sm-3">
           <h4 style="color: gray;" id="below">About</h4>
           <span>Contact Us</span><br>
           <span>About Us</span><br>
           <span>Careers</span><br>
           <span>Press</span>
         </div>
-        <div class="col">
+        <div class="col-sm-3">
           <h4 style="color: gray;">Mail Us</h4>
           <p style="font-size: 15px;">Andhra Mart Internet Private limited,</p>
           <p style="font-size: 15px;">100 Buildings Center, </p>
@@ -125,14 +124,14 @@
           <p style="font-size: 15px;">Mandapeta,555555</p>
           <p style="font-size: 15px;">Andhra Pradesh</p>
         </div>
-        <div class="col">
+        <div class="col-sm-3">
           <h4 style="color: gray;">Help</h4>
           <span>Payments</span><br>
           <span>Shipping</span><br>
           <span>Cancellation Policy</span><br>
           <span>FAQ</span>
         </div>
-        <div class="col">
+        <div class="col-sm-3">
           <h4 style="color: gray;">Consumer Policy</h4>
           <span>Cancellation & Returns</span><br>
           <span>Terms of Use</span><br>
@@ -146,7 +145,7 @@
       </div>
     </div>
   </footer>
-
+<!-- Footer ends -->
 
   <script src="/assets/javascript/magnify.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>

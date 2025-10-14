@@ -1,8 +1,8 @@
 
-
+// on default signup page will be loaded
 signup();
-console.log('dd')
 
+// Signup form will be displayed by executing this function
 function signup(){
     let doc= document.getElementById("data");
 
@@ -44,9 +44,9 @@ function signup(){
                <p id="mobile" class="text-danger"><br></p>
             </div>
             <p id="default"></p>
-            <div class="d-grid gap-2 col-2 mx-auto" style="display:grid; grid-template-columns:50% 50%;">
-                <div><button class="btn btn-primary" type="button" onclick="signup2()">Save</button></div>
-                <div> <a class="btn btn-success" onclick="login()">login</a> </div>
+            <div class="d-block d-md-flex justify-content-evenly d-grid gap-2  mx-auto" style="display:grid; grid-template-columns:50% 50%;">
+                <div><button class="btn btn-primary" style="font-size:20px" type="button" onclick="signup2()">Save</button></div>
+                <div> <a class="btn btn-success" style="font-size:20px" onclick="login()">Login</a> </div>
             </div>
             </div>
          </form>
@@ -56,7 +56,7 @@ function signup(){
 }
 
 
-
+// validating the signup form
 function signup2(){
 
     let pTag=document.getElementById("default");
@@ -167,24 +167,17 @@ let mod=document.getElementById("exampleModal");
 
 }
 
-
-
-
-
-
-
+// validating the login form
 function login2(){
     let pass1= document.getElementById("pswd").value;
      let mail=document.getElementById("mail2").value;
+     console.log('hhhh')
      document.getElementById("mail").innerHTML="";
-    document.getElementById("pass").innerHTML="";
+    document.getElementById("pass1").innerHTML="";
    
-
-
 let mailformat = /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/;
 if(mail.match(mailformat)){
         document.getElementById("mail").innerHTML="";
-        
 }
 else{
         document.getElementById("mail").innerHTML="You have entered an invalid email address!";
@@ -213,15 +206,16 @@ else{
 
 let mod=document.getElementById("exampleModal");
      let sri=new bootstrap.Modal(mod);
-
      sri.show();
 }
 
 
+// login form will be displayed by executing this function
 function login(){
     let doc=document.getElementById("data");
-    doc.innerHTML=`<div class="container" style="width:400px;" >             <!--container used for form structure-->
-        <form id="demo"  novalidate autocomplete="off" style="padding: 30px;" class="bg-light border border-1 rounded-3">
+    doc.innerHTML=`
+    <div class="container d-flex mx-auto justify-content-center" > 
+        <form id="demo"  novalidate autocomplete="off" class="bg-light border border-1 rounded-3 card p-5" >
         <h2> Login Form: </h2><br>
             <div>
                     Email: <input id="mail2"  type="email" class="form-control border border-secondary mt-2" placeholder="email" aria-label="email">        <!--for email-->
@@ -232,21 +226,19 @@ function login(){
                         Enter a password : <input id="pswd" type="password" class="form-control border border-secondary mt-2"  /> <!--for password-->
                          <br>
                         <p id="pass1" class="text-danger"></p><br>
-                 <div class="d-grid gap-2 col-6 mx-auto">
-                    
-                      
-                      
-                      
-                         <div class="d-grid gap-2  mx-auto" style="display:grid; grid-template-columns:30% 40% 30%;">
-                                <div><button class="btn btn-primary" type="button" onclick="login2()">Login</button></div>
-                                <button class="btn btn-danger" type="button" > forgot password</button>
-                                 <div><a class="btn btn-primary"  onclick="signup()">signup</a></div>
+                    <div class="">
+                         <div   class="d-block d-md-flex justify-content-evenly">
+                                <div><button class="btn btn-primary mb-2 w-100 me-2" style="font-size:20px" type="button" onclick="login2()">Login</button></div>
+                                 <div><button class="btn btn-primary mb-2 w-100" style="font-size:20px" type="button" onclick="signup()">Signup</button></div>
                          </div>
                 
-             </div>`
+                    </div>
+            </div>
+        </form>
+    </div>`
 }
 
-
+// star rating review card
 let stars = 
     document.getElementsByClassName("star");
 let output = 
