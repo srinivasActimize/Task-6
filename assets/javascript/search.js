@@ -97,10 +97,10 @@ function autocomplete(inp, arr) {
 }
 
 /*An array containing all the item names*/
-var items = ["apple","redmi","apple ipad","apple earpods","redmi earphone","kurtha","shirts and pant","shirts","pant",
+var arr = ["apple","redmi","apple ipad","apple earpods","redmi earphone","kurtha","shirts and pant","shirts","pant",
     "earphone","laptops","jeedipappu","glasses","bottles","mobile phone","mobile cover","laptop","laptop bag","watch",
     "smart watch","trimmer","headphone","shoes for men","shoes for women","t-shirt","t-shirt for men","keyboard","mouse",
     "power bank","camera","dslr camera","washing machine","refrigerator","mixer grinder","television","RAM","pickles","coockies","ball"];
 
 /*initiate the autocomplete function on the "myInput" element, and pass along the items array as possible autocomplete values:*/
-autocomplete(document.getElementById("myInput"), items);
+autocomplete(document.getElementById("myInput"), arr);

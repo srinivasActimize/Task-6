@@ -1,51 +1,72 @@
 
 // on  default electronics section will be loaded
-myfunc("electronics");
+window.onload=()=>myfunc("electronics");
 
-async function myfunc(msg) {
-  try {
+function myfunc(msg) {
+  // console.log("prods", prods);
+
+if (window.swiperInstance) {
+    window.swiperInstance.destroy(true, true);
+  }
+
     // fetching json file
-    let response = await fetch("../../assets/json/mart.json");
-    let prods = await response.json();
-    console.log("Fetched data:", prods);
-    //getting element from html using container11
-    let box = document.getElementById("containerr11");
-    box.innerHTML = "";
-
-    // filtering the data on type basis
-    let data = prods.filter(pro => pro.Type === msg);  
-
-    //iterating each itemm on json file
-    data.forEach(product => {
-      let price = product.Price;
-      let discountPrice = product.Price - (product.Price / 100 * product.Discount);
-      let name = product.name;
-      // Creating Card
-      let card = document.createElement("div");
-      card.classList.add('swiper-slide', 'pt-3', 'pb-3', 'col-sm-12', 'col-md-4');
-
-      let string = `
-        <div class="card_1 h-100 border rounded" style="padding:5px;">
-          <img src="${product.img}" alt="img" class="img-fluid border card-img-top rounded text-center mx-auto" 
-               style="width: 16rem;height: 16rem">
-          <div class="card-body p-2" id="my-card">                     
-            <p><b>${name}</b></p>
-            <p class="font-semibold"> <strike class="font-semibold">${price}</strike> ${discountPrice} (${product.Discount}% off)</p>
-            <p class="mb-2">${starRepeat(product.Rating)}</p>
-            <button type="button" class="btn btn-success w-100 font-semibold" onclick="modall()">Add to Cart</button>
+    // let response = await fetch("json/mart.json");
+    let prods= JSON.parse(items);
+    // let prods = await response.json();
+    let box = document.getElementById("data-box");
+    // box.innerHTML = "";
+    // let data = prods.filter(pro => pro.Type === msg);  
+    let insert='';
+       prods.forEach(product => {
+        if(product.Type===msg){
+        let price = product.Price;
+        let discountPrice = product.Price - (product.Price / 100 * product.Discount);
+        let name = product.name;
+      
+        insert+=`<div class="swiper-slide pt-3 pb-3 col-sm-12 col-md-4">
+          <div class="card_1 h-100 border rounded" style="padding:5px;">
+            <img src="${product.img}" alt="img" class="img-fluid border card-img-top rounded text-center mx-auto" 
+                style="width: 16rem;height: 16rem">
+            <div class="card-body p-2" id="my-card">                     
+              <p><b>${name}</b></p>
+              <p class="font-semibold"> <strike class="font-semibold">${price}</strike> ${discountPrice} (${product.Discount}% off)</p>
+              <p class="mb-2">${starRepeat(product.Rating)}</p>
+              <button type="button" class="btn btn-success w-100 font-semibold" onclick="modall()">Add to Cart</button>
+            </div>
           </div>
-        </div>`;
+          </div>`;
+          
+          }
+        });
+        box.innerHTML= insert;
 
-      card.innerHTML = string;
-      // adding the card to box 
-      box.appendChild(card);
-    });
+    // data.forEach(product => {
+      // let price = product.Price;
+      // let discountPrice = product.Price - (product.Price / 100 * product.Discount);
+      // let name = product.name;
+     
+      // let card = document.createElement("div");
+      // card.classList.add('swiper-slide', 'pt-3', 'pb-3', 'col-sm-12', 'col-md-4');
+
+      // let string = `
+      //   <div class="card_1 h-100 border rounded" style="padding:5px;">
+      //     <img src="${product.img}" alt="img" class="img-fluid border card-img-top rounded text-center mx-auto" 
+      //          style="width: 16rem;height: 16rem">
+      //     <div class="card-body p-2" id="my-card">                     
+      //       <p><b>${name}</b></p>
+      //       <p class="font-semibold"> <strike class="font-semibold">${price}</strike> ${discountPrice} (${product.Discount}% off)</p>
+      //       <p class="mb-2">${starRepeat(product.Rating)}</p>
+      //       <button type="button" class="btn btn-success w-100 font-semibold" onclick="modall()">Add to Cart</button>
+      //     </div>
+      //   </div>`;
+
+    //   card.innerHTML = string;
+       
+    //   box.appendChild(card);
+    // });
 
     resetSwiper();
-  } catch (error) {
-    console.log("error:", error);
-  }
-}
+  } 
 
 // function used for creating starRating
 function starRepeat(star) {
